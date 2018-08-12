@@ -2,6 +2,7 @@ Letsencrypt configuration (Traefik ACME configuration) requires access to the In
 
 
 sudo openssl req -x509 -out localhost.crt -keyout localhost.key -newkey rsa:2048 -nodes -sha256
+
  
 
 To use non-registered domains (e.g. myexample.com), put an entry in the relevant hosts file (e.g. /etc/hosts in Linux) on the machines that will access the app (including the Docker host)
