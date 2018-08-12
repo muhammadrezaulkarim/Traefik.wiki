@@ -1,7 +1,7 @@
 Letsencrypt configuration (Traefik ACME configuration) requires access to the Internet and registered DNS domain. The example is based on localhost domain. So, we created a self-signed certificate and key for the application using the following command and put in the '/c/Users/r_kar/traefik/certs' directory.
 
 
-openssl req -x509 -out localhost.crt -keyout localhost.key -newkey rsa:2048 -nodes -sha256
+sudo openssl req -x509 -out localhost.crt -keyout localhost.key -newkey rsa:2048 -nodes -sha256
  
 
 To use non-registered domains (e.g. myexample.com), put an entry in the relevant hosts file (e.g. /etc/hosts in Linux) on the machines that will access the app (including the Docker host)
