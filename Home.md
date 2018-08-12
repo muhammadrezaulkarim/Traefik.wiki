@@ -1,6 +1,5 @@
-Letsencrypt stuff (Traefik ACME configuration) requires access to the Internet and registered dns domain. The example is based on localhost domain. So, we created a self-signed cert and key for the application and put in the '/c/Users/r_kar/traefik/certs' directory.
+Letsencrypt stuff (Traefik ACME configuration) requires access to the Internet and registered dns domain. The example is based on localhost domain. So, we created a self-signed cert and key for the application with the following command and put in the '/c/Users/r_kar/traefik/certs' directory.
 
-command:
 
 openssl req -x509 -out localhost.crt -keyout localhost.key -newkey rsa:2048 -nodes -sha256
  
