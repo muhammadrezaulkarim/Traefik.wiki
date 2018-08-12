@@ -43,5 +43,7 @@ curl http://localhost/blog
 
 
 curl http://$(docker-machine ip)/apache
+
 curl http://$(docker-machine ip)/nginx
+
 curl http://$(docker-machine ip)/blog
