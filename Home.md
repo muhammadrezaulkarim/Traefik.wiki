@@ -7,7 +7,9 @@ openssl req -x509 -out localhost.crt -keyout localhost.key -newkey rsa:2048 -nod
 ****Required permissions:****
 
 sudo chmod 755 /c/Users/r_kar/traefik
+
 sudo chmod 750 /c/Users/r_kar/traefik/certs
+
 sudo chmod 750 /c/Users/r_kar/traefik/config
 
 
